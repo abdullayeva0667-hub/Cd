@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telegram</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <header class="sidebar-header">
+            <div class="menu">☰</div>
+            <input type="text" id="search" placeholder="Search">
+            <button class="edit">✎</button>
+        </header>
+
+        <div class="tabs">
+            <button class="active">All chats</button>
+            <button>Personal</button>
+            <button>Groups</button>
+        </div>
+
+        <div class="chat-list" id="chatList">
+
+            <div class="chat active"
+                data-name="Alex"
+                data-message="Hey! How are you?">
+                <img src="https://i.pravatar.cc/100?img=12">
+                <div class="chat-info">
+                    <div class="chat-top">
+                        <h4>Alex</h4>
+                        <span>17:30</span>
+                    </div>
+                    <p>Hey! How are you?</p>
+                </div>
+            </div>
+
+            <div class="chat"
+                data-name="Sarah"
+                data-message="See you tomorrow!">
+                <img src="https://i.pravatar.cc/100?img=47">
+                <div class="chat-info">
+                    <div class="chat-top">
+                        <h4>Sarah</h4>
+                        <span>16:45</span>
+                    </div>
+                    <p>See you tomorrow!</p>
+                </div>
+            </div>
+
+            <div class="chat"
+                data-name="Developers"
+                data-message="New project is ready">
+                <img src="https://i.pravatar.cc/100?img=13">
+                <div class="chat-info">
+                    <div class="chat-top">
+                        <h4>Developers</h4>
+                        <span>15:20</span>
+                    </div>
+                    <p>New project is ready</p>
+                </div>
+            </div>
+
+            <div class="chat"
+                data-name="Daniel"
+                data-message="Send me the files">
+                <img src="https://i.pravatar.cc/100?img=11">
+                <div class="chat-info">
+                    <div class="chat-top">
+                        <h4>Daniel</h4>
+                        <span>14:10</span>
+                    </div>
+                    <p>Send me the files</p>
+                </div>
+            </div>
+
+            <div class="chat"
+                data-name="Mom"
+                data-message="Don't forget!">
+                <img src="https://i.pravatar.cc/100?img=44">
+                <div class="chat-info">
+                    <div class="chat-top">
+                        <h4>Mom</h4>
+                        <span>12:05</span>
+                    </div>
+                    <p>Don't forget!</p>
+                </div>
+            </div>
+
+        </div>
+    </aside>
+
+
+    <!-- CHAT AREA -->
+    <main class="main">
+
+        <header class="chat-header">
+            <div class="user">
+                <img id="headerAvatar"
+                    src="https://i.pravatar.cc/100?img=12">
+
+                <div>
+                    <h3 id="headerName">Alex</h3>
+                    <span>last seen recently</span>
+                </div>
+            </div>
+
+            <div class="header-actions">
+                <button>⌕</button>
+                <button>⋮</button>
+            </div>
+        </header>
+
+
+        <section class="messages" id="messages">
+
+            <div class="date">December 18</div>
+
+            <div class="message received">
+                Hey! How are you?
+                <span>17:25</span>
+            </div>
+
+            <div class="message sent">
+                I'm good! What about you?
+                <span>17:26 ✓✓</span>
+            </div>
+
+            <div class="message received">
+                Everything is great.
+                <span>17:28</span>
+            </div>
+
+            <div class="message received">
+                Are you working on the new project?
+                <span>17:30</span>
+            </div>
+
+        </section>
+
+
+        <footer class="message-input">
+            <button>＋</button>
+            <input
+                type="text"
+                id="messageInput"
+                placeholder="Message..."
+            >
+            <button id="sendBtn">➤</button>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
